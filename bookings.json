@@ -1,0 +1,24 @@
+[
+  {
+    "id": "BK-0001",
+    "passenger_name": "ivy embodo",
+    "flight_code": "PR-2967",
+    "route": "MNL -> PPS",
+    "departure_time": "03:45 PM",
+    "flight_date": "2027-01-26",
+    "seat_number": "11A",
+    "total_price": 2850.0,
+    "created_at": "2026-12-13 02:15:31"
+  },
+  {
+    "id": "BK-0002",
+    "passenger_name": "ivy embodo",
+    "flight_code": "5J-560",
+    "route": "MNL -> CEB",
+    "departure_time": "08:00 AM",
+    "flight_date": "2027-03-26",
+    "seat_number": "11A",
+    "total_price": 2450.0,
+    "created_at": "2026-12-13 02:18:03"
+  }
+]
